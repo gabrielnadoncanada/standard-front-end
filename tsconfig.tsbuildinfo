@@ -1,0 +1,1 @@
+{"root":["./src/app.vue","./src/db.ts","./src/main.ts","./src/components/workordershell.vue","./src/composables/useconnectivity.ts","./src/composables/usesyncmanager.ts","./src/services/offlinefetch.ts","./src/services/workorderservice.ts","./server/db.ts","./server/index.ts","./server/init-db.ts","./vite.config.ts"],"version":"5.9.3"}
